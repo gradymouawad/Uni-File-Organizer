@@ -1,8 +1,6 @@
 from pathlib import Path
 import re
 import shutil
-import argparse
-import logging
 
 inbox_dir = Path.home() / "Desktop" #Path object here just uses path objects to smartly manipulate directories.
 base_dir = Path.home() / "Desktop" / "UNI"  #Path.home() just safely puts me in Users/gmouawad
